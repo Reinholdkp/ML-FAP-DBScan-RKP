@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>DBSCAN - Recomendador de Viagens</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Recomendador de Viagens</h1>
+  <p>Clusterização inteligente de ofertas (DBSCAN)</p>
+
+  <label>Renda Mensal (R$)</label>
+  <input type="number" id="renda" placeholder="Ex: 4500">
+
+  <label>Frequência de Viagens (por ano)</label>
+  <input type="number" id="frequencia" placeholder="Ex: 2">
+
+  <label>Idade</label>
+  <input type="number" id="idade" placeholder="Ex: 35">
+
+  <label>Gênero</label>
+  <select id="sexo">
+    <option value="masculino">Masculino</option>
+    <option value="feminino">Feminino</option>
+  </select>
+
+  <label>Possui Filhos?</label>
+  <select id="temFilhos">
+    <option value="nao">Não</option>
+    <option value="sim">Sim</option>
+  </select>
+
+  <button onclick="classificarCliente()">Gerar Oferta de Viagem</button>
+
+  <div id="resultado"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
